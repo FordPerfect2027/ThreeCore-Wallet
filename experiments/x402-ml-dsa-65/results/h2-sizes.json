@@ -1,0 +1,536 @@
+{
+  "runtime": "v24.22.3",
+  "handshake": {
+    "alpn": "h2",
+    "tls": "TLSv1.3",
+    "authorized": true
+  },
+  "scope": "local HTTP/2 over TLS to gateway; HTTP/1.1 upstream",
+  "accounting": "uncompressed RFC 9113 field-section bytes; both limits enforced by lab code, not HPACK lengths",
+  "rows": [
+    {
+      "fixture": "ed-http",
+      "edgeBudget": 4096,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 754,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-http",
+      "edgeBudget": 4096,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 754,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-http",
+      "edgeBudget": 4096,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 754,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "pqc-http",
+      "edgeBudget": 4096,
+      "clientBudget": 4096,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-http",
+      "edgeBudget": 4096,
+      "clientBudget": 8192,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-http",
+      "edgeBudget": 4096,
+      "clientBudget": 16384,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "ed-inline",
+      "edgeBudget": 4096,
+      "clientBudget": 4096,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "ed-inline",
+      "edgeBudget": 4096,
+      "clientBudget": 8192,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "ed-inline",
+      "edgeBudget": 4096,
+      "clientBudget": 16384,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-inline",
+      "edgeBudget": 4096,
+      "clientBudget": 4096,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-inline",
+      "edgeBudget": 4096,
+      "clientBudget": 8192,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-inline",
+      "edgeBudget": 4096,
+      "clientBudget": 16384,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "dual-inline",
+      "edgeBudget": 4096,
+      "clientBudget": 4096,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "dual-inline",
+      "edgeBudget": 4096,
+      "clientBudget": 8192,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "dual-inline",
+      "edgeBudget": 4096,
+      "clientBudget": 16384,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-body",
+      "edgeBudget": 4096,
+      "clientBudget": 4096,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-body",
+      "edgeBudget": 4096,
+      "clientBudget": 8192,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-body",
+      "edgeBudget": 4096,
+      "clientBudget": 16384,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "ed-http",
+      "edgeBudget": 8192,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 754,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-http",
+      "edgeBudget": 8192,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 754,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-http",
+      "edgeBudget": 8192,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 754,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "pqc-http",
+      "edgeBudget": 8192,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5080,
+      "outcome": "client-field-overflow"
+    },
+    {
+      "fixture": "pqc-http",
+      "edgeBudget": 8192,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5080,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "pqc-http",
+      "edgeBudget": 8192,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5080,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-inline",
+      "edgeBudget": 8192,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 7178,
+      "outcome": "client-field-overflow"
+    },
+    {
+      "fixture": "ed-inline",
+      "edgeBudget": 8192,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 7178,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-inline",
+      "edgeBudget": 8192,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 7178,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "pqc-inline",
+      "edgeBudget": 8192,
+      "clientBudget": 4096,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-inline",
+      "edgeBudget": 8192,
+      "clientBudget": 8192,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-inline",
+      "edgeBudget": 8192,
+      "clientBudget": 16384,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "dual-inline",
+      "edgeBudget": 8192,
+      "clientBudget": 4096,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "dual-inline",
+      "edgeBudget": 8192,
+      "clientBudget": 8192,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "dual-inline",
+      "edgeBudget": 8192,
+      "clientBudget": 16384,
+      "status": 502,
+      "edge": "edge-field-budget",
+      "rawSectionBytes": 221,
+      "outcome": "edge-field-overflow"
+    },
+    {
+      "fixture": "pqc-body",
+      "edgeBudget": 8192,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5082,
+      "outcome": "client-field-overflow"
+    },
+    {
+      "fixture": "pqc-body",
+      "edgeBudget": 8192,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5082,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "pqc-body",
+      "edgeBudget": 8192,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5082,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-http",
+      "edgeBudget": 16384,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 754,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-http",
+      "edgeBudget": 16384,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 754,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-http",
+      "edgeBudget": 16384,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 754,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "pqc-http",
+      "edgeBudget": 16384,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5080,
+      "outcome": "client-field-overflow"
+    },
+    {
+      "fixture": "pqc-http",
+      "edgeBudget": 16384,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5080,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "pqc-http",
+      "edgeBudget": 16384,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5080,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-inline",
+      "edgeBudget": 16384,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 7174,
+      "outcome": "client-field-overflow"
+    },
+    {
+      "fixture": "ed-inline",
+      "edgeBudget": 16384,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 7174,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "ed-inline",
+      "edgeBudget": 16384,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 7174,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "pqc-inline",
+      "edgeBudget": 16384,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 11500,
+      "outcome": "client-field-overflow"
+    },
+    {
+      "fixture": "pqc-inline",
+      "edgeBudget": 16384,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 11500,
+      "outcome": "client-field-overflow"
+    },
+    {
+      "fixture": "pqc-inline",
+      "edgeBudget": 16384,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 11500,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "dual-inline",
+      "edgeBudget": 16384,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 11788,
+      "outcome": "client-field-overflow"
+    },
+    {
+      "fixture": "dual-inline",
+      "edgeBudget": 16384,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 11788,
+      "outcome": "client-field-overflow"
+    },
+    {
+      "fixture": "dual-inline",
+      "edgeBudget": 16384,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 11788,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "pqc-body",
+      "edgeBudget": 16384,
+      "clientBudget": 4096,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5082,
+      "outcome": "client-field-overflow"
+    },
+    {
+      "fixture": "pqc-body",
+      "edgeBudget": 16384,
+      "clientBudget": 8192,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5082,
+      "outcome": "verified"
+    },
+    {
+      "fixture": "pqc-body",
+      "edgeBudget": 16384,
+      "clientBudget": 16384,
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5082,
+      "outcome": "verified"
+    }
+  ],
+  "controls": [
+    {
+      "variant": "duplicate-header",
+      "status": 502,
+      "edge": "ambiguous-upstream-proof-fields",
+      "rawSectionBytes": 235,
+      "outcome": "edge-ambiguous-proof-fields"
+    },
+    {
+      "variant": "alter-payment",
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5080,
+      "outcome": "proof-rejected",
+      "reason": "signature verification failed"
+    },
+    {
+      "variant": "alter-body",
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 5082,
+      "outcome": "proof-rejected",
+      "reason": "body digest mismatch"
+    },
+    {
+      "variant": "wrong-target",
+      "status": 200,
+      "edge": "forwarded",
+      "rawSectionBytes": 11504,
+      "outcome": "proof-rejected",
+      "reason": "signature verification failed"
+    },
+    {
+      "variant": "untrusted-tls",
+      "outcome": "certificate-rejected",
+      "code": "DEPTH_ZERO_SELF_SIGNED_CERT"
+    }
+  ]
+}

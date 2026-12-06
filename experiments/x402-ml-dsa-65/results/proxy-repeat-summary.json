@@ -1,0 +1,13 @@
+{
+  "client": "v24.22.3",
+  "proxy": "Python standard-library reverse proxy, loopback only",
+  "samples": 50,
+  "counts": {
+    "verified": 1000,
+    "proxy-header-overflow": 700,
+    "client-header-overflow": 100,
+    "verification-rejected": 100
+  },
+  "attempts": 1900,
+  "expectedDistributionEverySample": true
+}
