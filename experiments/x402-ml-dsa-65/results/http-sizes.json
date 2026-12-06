@@ -1,0 +1,110 @@
+{
+  "node": "v24.22.3",
+  "openssl": "3.5.9",
+  "protocol": "HTTP/1.1 on 127.0.0.1",
+  "agentRequest": {
+    "signed": 204,
+    "modifiedTarget": 400,
+    "modifiedBody": 400
+  },
+  "crypto": [
+    {
+      "alg": "EdDSA",
+      "publicKey": 32,
+      "signature": 64,
+      "compactJws": 366
+    },
+    {
+      "alg": "ML-DSA-65",
+      "publicKey": 1952,
+      "signature": 3309,
+      "compactJws": 4699
+    }
+  ],
+  "rows": [
+    {
+      "case": "ed-http",
+      "signature": 93,
+      "signatureInput": 187,
+      "paymentResponse": 24,
+      "settings": {
+        "4096": "verified",
+        "8192": "verified",
+        "16384": "verified"
+      },
+      "headerFieldLinesBytes": 493
+    },
+    {
+      "case": "ml-http",
+      "signature": 4417,
+      "signatureInput": 189,
+      "paymentResponse": 24,
+      "settings": {
+        "4096": "HPE_HEADER_OVERFLOW",
+        "8192": "verified",
+        "16384": "verified"
+      },
+      "headerFieldLinesBytes": 4819
+    },
+    {
+      "case": "dual-http",
+      "signature": 4512,
+      "signatureInput": 378,
+      "paymentResponse": 24,
+      "settings": {
+        "4096": "HPE_HEADER_OVERFLOW",
+        "8192": "verified",
+        "16384": "verified"
+      },
+      "headerFieldLinesBytes": 5103
+    },
+    {
+      "case": "ed-http+ml-jws-inline",
+      "signature": 93,
+      "signatureInput": 187,
+      "paymentResponse": 6428,
+      "settings": {
+        "4096": "HPE_HEADER_OVERFLOW",
+        "8192": "verified",
+        "16384": "verified"
+      },
+      "headerFieldLinesBytes": 6897
+    },
+    {
+      "case": "ml-http+ml-jws-inline",
+      "signature": 4417,
+      "signatureInput": 189,
+      "paymentResponse": 6428,
+      "settings": {
+        "4096": "HPE_HEADER_OVERFLOW",
+        "8192": "HPE_HEADER_OVERFLOW",
+        "16384": "verified"
+      },
+      "headerFieldLinesBytes": 11223
+    },
+    {
+      "case": "dual-http+ml-jws-inline",
+      "signature": 4512,
+      "signatureInput": 378,
+      "paymentResponse": 6432,
+      "settings": {
+        "4096": "HPE_HEADER_OVERFLOW",
+        "8192": "HPE_HEADER_OVERFLOW",
+        "16384": "verified"
+      },
+      "headerFieldLinesBytes": 11511
+    },
+    {
+      "case": "ml-http+ml-jws-body",
+      "signature": 4417,
+      "signatureInput": 189,
+      "paymentResponse": 24,
+      "settings": {
+        "4096": "HPE_HEADER_OVERFLOW",
+        "8192": "verified",
+        "16384": "verified"
+      },
+      "headerFieldLinesBytes": 4827
+    }
+  ]
+}

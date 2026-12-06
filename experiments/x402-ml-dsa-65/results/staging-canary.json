@@ -1,0 +1,68 @@
+{
+  "runtime": "v24.22.3",
+  "scope": "synthetic-loopback-canary",
+  "blockchainRpcUsed": false,
+  "results": [
+    {
+      "outcome": "verified",
+      "fixture": "ed-inline",
+      "protocol": "h1",
+      "tls": null,
+      "httpStatus": 200,
+      "headerSectionBytes": 7101,
+      "bodyBytes": 33,
+      "signatureAlgorithms": [
+        "EdDSA"
+      ],
+      "receiptAlgorithm": "ML-DSA-65",
+      "placement": "header",
+      "settlementVerifiedOnChain": false
+    },
+    {
+      "outcome": "verified",
+      "fixture": "pqc-inline",
+      "protocol": "h1",
+      "tls": null,
+      "httpStatus": 200,
+      "headerSectionBytes": 11427,
+      "bodyBytes": 33,
+      "signatureAlgorithms": [
+        "ML-DSA-65"
+      ],
+      "receiptAlgorithm": "ML-DSA-65",
+      "placement": "header",
+      "settlementVerifiedOnChain": false
+    },
+    {
+      "outcome": "verified",
+      "fixture": "dual-inline",
+      "protocol": "h1",
+      "tls": null,
+      "httpStatus": 200,
+      "headerSectionBytes": 11715,
+      "bodyBytes": 33,
+      "signatureAlgorithms": [
+        "EdDSA",
+        "ML-DSA-65"
+      ],
+      "receiptAlgorithm": "ML-DSA-65",
+      "placement": "header",
+      "settlementVerifiedOnChain": false
+    },
+    {
+      "outcome": "verified",
+      "fixture": "pqc-body",
+      "protocol": "h1",
+      "tls": null,
+      "httpStatus": 200,
+      "headerSectionBytes": 4923,
+      "bodyBytes": 4900,
+      "signatureAlgorithms": [
+        "ML-DSA-65"
+      ],
+      "receiptAlgorithm": "ML-DSA-65",
+      "placement": "body-lab",
+      "settlementVerifiedOnChain": false
+    }
+  ]
+}
