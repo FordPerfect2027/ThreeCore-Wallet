@@ -19,7 +19,7 @@ function fromPairs(pairs) {
   return headers;
 }
 
-async function startProxy(upstreamPort, upstreamBudget, variant) {
+export async function startProxy(upstreamPort, upstreamBudget, variant) {
   const child = spawn(cmd, [py, '--upstream-port', String(upstreamPort), '--upstream-header-bytes',
     String(upstreamBudget), '--variant', variant], { stdio: ['ignore', 'pipe', 'pipe'] });
   // Keep a handle for cleanup before resolving startup.

@@ -1,0 +1,24 @@
+# Example include for an isolated loopback server, under nginx http {}.
+# Not for direct installation on a public server.
+server {
+    listen 127.0.0.1:8942;
+    server_name 127.0.0.1;
+
+    location ^~ /_threecore/x402-canary/ {
+        proxy_pass http://127.0.0.1:8842;
+        proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        proxy_set_header Accept-Encoding "";
+        proxy_buffering on;
+        proxy_buffer_size 16k;
+        proxy_buffers 4 16k;
+        proxy_busy_buffers_size 32k;
+        proxy_cache off;
+        proxy_intercept_errors off;
+        gzip off;
+    }
+
+    location / {
+        return 404;
+    }
+}

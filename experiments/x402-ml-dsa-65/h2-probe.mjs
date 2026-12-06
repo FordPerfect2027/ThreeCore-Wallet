@@ -41,7 +41,7 @@ function rawValues(pairs, name) {
   return values;
 }
 
-async function localTLS() {
+export async function localTLS() {
   const dir = await mkdtemp(join(tmpdir(), 'threecore-h2-'));
   try {
     const keyPath = join(dir, 'key.pem'), certPath = join(dir, 'cert.pem');
